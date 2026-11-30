@@ -4,11 +4,17 @@
 
 📫 yunglee1548@gmail.com
 
+## 📂 Projects
+
+| 프로젝트 | 한 줄 소개 | 역할 |
+| --- | --- | --- |
+| [👗 Fashion Planner](#fashion-planner) | 트렌드 근거가 붙은 신상품 기획안을 만드는 멀티 에이전트 시스템 | 전체 기획 · 재고 매칭 서비스 개발 · 기획서 디자인 |
+| [🚗 짠드라이브](#zzan-drive) | 아낀 돈만큼 캐릭터가 자라는 차량용 절약 앱 | 팀장 · 기획 · 디자인 총괄 · 캐릭터 제작 |
+
 ---
 
-## 🚗 Projects
-
-### [Fashion Planner](https://github.com/kg-trend)
+<a id="fashion-planner"></a>
+## 👗 [Fashion Planner](https://github.com/kg-trend)
 
 > 트렌드 근거가 붙은 신상품 기획안을 만드는 멀티 에이전트 시스템.
 > MD가 "27년 SS 상의"처럼 요청하면, 서비스 5개가 트렌드·재고·신상품·판매 검토를 차례로 처리해 한 장짜리 기획서 PNG를 만듭니다.
@@ -20,7 +26,7 @@
 | 역할 | 전체 기획 · 재고 매칭 서비스 개발 · 기획서 디자인 |
 | 링크 | [kg-trend](https://github.com/kg-trend) · [inventory](https://github.com/kg-trend/fashion-planner-inventory) · [orchestrator](https://github.com/kg-trend/fashion-planner-orchestrator) |
 
-#### 담당한 부분
+### 담당한 부분
 
 **전체 기획**
 - 서비스 콘셉트: MD의 요청을 트렌드 근거가 붙은 신상품 기획안으로 바꾸는 흐름 설계
@@ -47,7 +53,7 @@
   - LLM 호출 한 번으로 SWOT·프로모션·차별화 포인트 초안 작성(프롬프트 설계 포함)
   - 허용한 사이트에서만 기사 사진을 받는 기능
 
-#### 사용 기술
+### 사용 기술
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -61,9 +67,12 @@
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 
-> 학습용 비상업 프로젝트입니다. Condé Nast, Vogue Korea, 무신사, H&M과 관련이 없으며, 'Vogue'는 해당 권리자의 상표입니다.
+<sub>※ 학습용 비상업 프로젝트입니다. Condé Nast, Vogue Korea, 무신사, H&M과 관련이 없으며, 'Vogue'는 해당 권리자의 상표입니다.</sub>
 
-### [짠드라이브 (ZZAN DRIVE)](https://github.com/ZZAN-DRIVE/zzan-drive-pleos)
+---
+
+<a id="zzan-drive"></a>
+## 🚗 [짠드라이브 (ZZAN DRIVE)](https://github.com/ZZAN-DRIVE/zzan-drive-pleos)
 
 > 이동에 드는 돈 전체를 계산해 가장 이득인 선택을 캐릭터 음성으로 알려 주고,
 > 차가 직접 확인한 절약액만큼 캐릭터를 키우는 차량용 앱
@@ -76,7 +85,7 @@
 | 역할 | 팀장 · 기획 · 디자인 총괄 · 캐릭터 제작 |
 | 링크 | [ZZAN-DRIVE](https://github.com/ZZAN-DRIVE) · [저장소](https://github.com/ZZAN-DRIVE/zzan-drive-pleos) |
 
-#### 담당한 부분
+### 담당한 부분
 
 **기획**
 - 서비스 기획 전반: 문제 정의, 사용자·시장 조사, 핵심 흐름(비용 계산 → 음성 안내 → 차량 확인 → 적립 → 캐릭터 성장) 설계, 사용 시나리오, 기대효과, 수익 모델
@@ -92,7 +101,7 @@
 - 앱 화면에 현대자동차 CI 색 체계 적용
 - 기획서 도식 제작: 서비스 흐름도, 이용 흐름, 캐릭터 레벨표 등
 
-#### 사용 기술
+### 사용 기술
 
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
 ![Meshy](https://img.shields.io/badge/Meshy-000000?style=flat-square)
